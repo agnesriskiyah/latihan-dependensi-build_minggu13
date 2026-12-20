@@ -1,0 +1,43 @@
+
+version: 2
+
+updates:
+  # Dependencies project utama
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # Dependencies Service A
+  - package-ecosystem: "npm"
+    directory: "/service-a"
+    schedule:
+      interval: "weekly"
+
+  # Dependencies Service B
+  - package-ecosystem: "npm"
+    directory: "/service-b"
+    schedule:
+      interval: "weekly"
+
+  # Docker images
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  - package-ecosystem: "docker"
+    directory: "/service-a"
+    schedule:
+      interval: "weekly"
+
+  - package-ecosystem: "docker"
+    directory: "/service-b"
+    schedule:
+      interval: "weekly"
+
+  # GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
